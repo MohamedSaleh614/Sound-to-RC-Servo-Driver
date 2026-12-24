@@ -10,8 +10,6 @@
 
 ## Files
 - KiCad schematic and PCB files
-- Gerbers and drill files
-- 3D renders / notes
 
 ## Before Ordering
 - Refill zones (`B`), confirm 0 DRC errors, and check Gerbers for slivers or tight clearances.
